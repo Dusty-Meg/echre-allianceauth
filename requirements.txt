@@ -11,7 +11,8 @@ git+https://github.com/Dusty-Meg/aa-wizard-industry.git@prod
 aa-market-manager==3.1.0
 discordproxy==1.5.1
 aa-discordnotify==4.0.1
-aa-miningtaxes==2.0.4
+# aa-miningtaxes==2.0.4
+git+https://gitlab.com/Dusty-Meg/aa-miningtaxes.git@perf/user-summary-speedup
 aa-moonmining==3.2.0 # Requires django-eveuniverse 
 aa-buybackprogram==3.1.0 # Requires django-eveuniverse
 aa-taskmonitor==1.1.1
