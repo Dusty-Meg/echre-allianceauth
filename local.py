@@ -267,3 +267,13 @@ SILKY_PERMISSIONS = lambda user: user.is_superuser
 # HRAPPS
 MEDIA_URL = "/media/"
 MEDIA_ROOT = "/var/www/myauth/media/"
+
+# Logging
+# base.py logs allianceauth, extensions (every plugin using get_extension_logger) and esi
+# at DEBUG. That floods the container logs and costs CPU, and in Celery workers each line
+# is printed twice because it also propagates to Celery's root handler.
+# INFO keeps normal activity, warnings and errors. Set back to "DEBUG" when debugging.
+for _logger_name in ("allianceauth", "extensions", "esi"):
+    LOGGING["loggers"][_logger_name]["level"] = "INFO"
+    LOGGING["loggers"][_logger_name]["propagate"] = False
+LOGGING["handlers"]["console"]["level"] = "INFO"
