@@ -231,28 +231,7 @@ CELERYBEAT_SCHEDULE['update_all_corpstats'] = {
     'schedule': crontab(day_of_month="1", hour=0, minute=32),
 }
 
-
-## Settings for Structure Timers
-CELERYBEAT_SCHEDULE['structuretimers_housekeeping'] = {
-    'task': 'structuretimers.tasks.housekeeping',
-    'schedule': crontab(minute=0, hour=3),
-}
-
-
-## Settings for Structures 
-CELERYBEAT_SCHEDULE['structures_update_all_structures'] = {
-    'task': 'structures.tasks.update_all_structures',
-    'schedule': 1800,
-}
-CELERYBEAT_SCHEDULE['structures_fetch_all_notifications'] = {
-    'task': 'structures.tasks.fetch_all_notifications',
-    'schedule': 300,
-}
-
-
-## Settings for Structures
-STRUCTURES_FEATURE_STARBASES = False
-STRUCTURES_FEATURE_CUSTOMS_OFFICES = False
+## Settings for AA-BuybackProgram
 CELERYBEAT_SCHEDULE['buybackprogram_update_all_prices'] = {
     'task': 'buybackprogram.tasks.update_all_prices',
     'schedule': crontab(minute=0, hour='0'),
