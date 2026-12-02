@@ -267,6 +267,9 @@ SILKY_PERMISSIONS = lambda user: user.is_superuser
 # HRAPPS
 MEDIA_URL = "/media/"
 MEDIA_ROOT = "/var/www/myauth/media/"
+# hrapps' admin dashboard reads DISCORD_BOT_COGS unguarded to detect aadiscordbot's
+# recruit_me cog. We don't run aadiscordbot, so define it empty to stop /hradmin/ crashing.
+DISCORD_BOT_COGS = []
 
 # Logging
 # base.py logs allianceauth, extensions (every plugin using get_extension_logger) and esi
