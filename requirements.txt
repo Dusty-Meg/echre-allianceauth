@@ -22,5 +22,5 @@ aa-contacts==1.0.2
 # indy-hub==1.18.3
 git+https://github.com/Erkaek/aa-Indy_Hub.git@f8c26b0
 django-silk==5.6.0
-aa-hrapps==1.0.4
+aa-hrapps==1.0.5
 httpx==0.29.0 # for now
