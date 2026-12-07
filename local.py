@@ -287,3 +287,7 @@ for _logger_name in ("allianceauth", "extensions", "esi"):
     LOGGING["loggers"][_logger_name]["level"] = "INFO"
     LOGGING["loggers"][_logger_name]["propagate"] = False
 LOGGING["handlers"]["console"]["level"] = "INFO"
+
+
+# WIZARD - Industry
+WIZARDINDUSTRY_BLUEPRINT_SYNC_MAX_PER_RUN = 100
