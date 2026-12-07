@@ -194,6 +194,10 @@ CELERY_CACHE_BACKEND = 'django-cache'
 
 MININGTAXES_UNKNOWN_TAX_RATE = 0.0
 MININGTAXES_ALWAYS_TAX_REFINED = True
+# Daily update deletes characters (with their ledger and credits) whose main left the
+# corps tracked by the accountant characters. Deletes nothing if over 10% would go;
+# clear a backlog with: manage.py miningtaxes_prune_non_corpies --dry-run / --force
+MININGTAXES_PRUNE_LEAVERS = True
 
 CELERYBEAT_SCHEDULE['miningtaxes_update_daily'] = {
     'task': 'miningtaxes.tasks.update_daily',
