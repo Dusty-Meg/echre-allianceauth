@@ -88,7 +88,10 @@ INSTALLED_APPS += [
     'aa_bb',
     'aa_contacts',
     'eve_sde',
-    'indy_hub',
+    # Scream test from 2026-12-07: unloaded, tables and data kept. To restore, uncomment
+    # here and the allianceauth_worker_indyhub service in the compose file.
+    # To remove for good: re-enable, run `migrate indy_hub zero`, then remove it.
+    # 'indy_hub',
     'authstats',
     'silk',
     'allianceauth.hrapplications',
