@@ -129,11 +129,6 @@ DISCORD_SYNC_NAMES = False
 
 DISCORDPROXY_HOST = os.environ.get("DISCORDPROXY_HOST")
 
-CELERYBEAT_SCHEDULE['discord.update_all_usernames'] = {
-    'task': 'discord.update_all_usernames',
-    'schedule': crontab(minute='0', hour='*/12'),
-}
-
 JABBERBOT_URL = os.environ.get("JABBERBOT_URL")
 HR_FORUM_WEBHOOK = os.environ.get("HR_FORUM_WEBHOOK")
 
