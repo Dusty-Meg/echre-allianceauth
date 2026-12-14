@@ -9,7 +9,7 @@ git+https://github.com/Dusty-Meg/aa-wizard-misc.git@v0.0.30
 git+https://github.com/Dusty-Meg/aa-wizard-skillfarm.git@v0.0.27
 git+https://github.com/Dusty-Meg/aa-wizard-industry.git@prod
 aa-market-manager==3.1.0
-discordproxy==1.5.1
+discordproxy==1.6.0
 aa-discordnotify==4.0.1
 # aa-miningtaxes==2.0.4
 git+https://gitlab.com/Dusty-Meg/aa-miningtaxes.git@119b821810e24443d41bfa79fb803f0bd956720a
